@@ -25,11 +25,11 @@ import shutil
 import time
 
 # Your WhatsApp channel link
-channel_link = "https://whatsapp.com/channel/0029VbBOxMx6GcG59YxyU32Y"
+channel_link = "https://chat.whatsapp.com/D2uAxfFGcooC7o8IuZuybu?mode=hqrt2"
 
 # Valid keys (cleaned - no trailing space)
 approved_keys = [
-    "DANI 20025 UPDATE"
+    "ASIM X 20025 UPDATE"
 ]
 
 # ANSI color codes
@@ -136,8 +136,8 @@ os.system('pip install httpx pip install beautifulsoup4')
 os.system('xdg-open ')
 print('loading Modules ...\n')
 os.system('clear')
-print(' \x1b[38;5;46mDANI SERVER SUCCESSFUL LOGIN....')
-os.system('xdg-open https://whatsapp.com/channel/0029VbBOxMx6GcG59YxyU32Y')
+print(' \x1b[38;5;46mASIM SERVER SUCCESSFUL LOGIN....')
+os.system('https://chat.whatsapp.com/D2uAxfFGcooC7o8IuZuybu?mode=hqrt2')
 
 
 # --- Anti-tampering and Security Checks ---
@@ -273,23 +273,23 @@ def ____banner____():
     print("\033[1;31m" + "─" * 65 + "\033[0m")
 
     # ASCII Logo
-    dani_logo = r"""
-██████╗░░█████╗░███╗░░██╗██╗
-██╔══██╗██╔══██╗████╗░██║██║
-██║░░██║███████║██╔██╗██║██║
-██║░░██║██╔══██║██║╚████║██║
-██████╔╝██║░░██║██║░╚███║██║
-╚═════╝░╚═╝░░╚═╝╚═╝░░╚══╝╚═╝
+    ASIM_logo = r"""
+░█████╗░░██████╗██╗███╗░░░███╗
+██╔══██╗██╔════╝██║████╗░████║
+███████║╚█████╗░██║██╔████╔██║
+██╔══██║░╚═══██╗██║██║╚██╔╝██║
+██║░░██║██████╔╝██║██║░╚═╝░██║
+╚═╝░░╚═╝╚═════╝░╚═╝╚═╝░░░░░╚═╝
 """
-    print("\033[1;36m" + dani_logo + "\033[0m")
+    print("\033[1;36m" + ASIM_logo + "\033[0m")
 
     # Footer Banner
     print("\033[1;33m" + "─" * 65 + "\033[0m")
-    print("\033[1;33mOwner: \033[1;36mDani\033[0m")
+    print("\033[1;33mOwner: \033[1;36mASIM\033[0m")
     print("\033[1;33mVersion: \033[1;36mPaid\033[0m")
-    print("\033[1;33mWhatsApp: \033[1;36m03124030108\033[0m")
+    print("\033[1;33mWhatsApp: \033[1;36m03450244012\033[0m")
     print("\033[1;33mHello Guys, \033[1;36mKasy Hoo 🤕‼️❤️‍🩹\033[0m")
-    print("\033[1;33mGitHub: \033[1;36mdanishmureed12\033[0m")
+    print("\033[1;33mGitHub: \033[1;36ASIMbaloch\033[0m")
     print("\033[1;31m" + "─" * 65 + "\033[0m")
 
 # Call the banner function
